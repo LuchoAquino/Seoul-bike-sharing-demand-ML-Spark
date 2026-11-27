@@ -1,0 +1,14 @@
+# Python virtual environment (recreate it with requirements.txt)
+.venv/
+venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Files generated when the notebook runs
+data/*.parquet/
+models/
+spark-warehouse/
+metastore_db/
+derby.log
