@@ -19,12 +19,13 @@ Final project of the **IBDS (Big Data) course at IMT**. The goal is to predict *
 
 ## Results (test set)
 
-| Model | RMSE | MAE | R² |
-|---|---|---|---|
-| Baseline (mean) | 653.7 | 517.5 | 0.00 |
-| Linear Regression | 378.1 | 282.3 | 0.665 |
-| Random Forest | 213.0 | 140.3 | 0.894 |
-| Random Forest (tuned, `maxDepth=15`) | 186.8 | 118.6 | **0.918** |
+| Model | Features | RMSE | MAE | R² |
+|---|---|---|---|---|
+| Baseline (mean) | – | 653.7 | 517.5 | 0.00 |
+| Linear Regression | 12 | 378.1 | 282.3 | 0.665 |
+| Random Forest | 12 | 213.0 | 140.3 | 0.894 |
+| Random Forest | 8 | 207.7 | 134.4 | 0.899 |
+| Random Forest (tuned, `maxDepth=15`) | 8 | 186.9 | 118.7 | **0.918** |
 
 ## Repository structure
 
@@ -40,7 +41,9 @@ The Parquet files (`data/*.parquet`) and the virtual environment are **not** inc
 
 ## How to run it
 
-**Requirements:** Python **3.11** and **Java 17 or 21** (Spark needs Java; check with `java -version`).
+In an environment with PySpark, open `seoul_bike_demand.ipynb` and click *Run All*. The first cell (**0. Installation**) installs `plotly` and `pyarrow` if they are missing and downloads the dataset from UCI if `data/SeoulBikeData.csv` is not there.
+
+To recreate the exact environment we used (Python **3.11**, **Java 17 or 21**):
 
 ```bash
 git clone https://github.com/LuchoAquino/Seoul-bike-sharing-demand-ML-Spark.git
